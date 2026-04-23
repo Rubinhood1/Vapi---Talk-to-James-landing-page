@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Talk to James — HVAC/R System Upgrades Consultant</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f3; color: #1a1a1a; min-height: 100vh; display: flex; align-items: flex-start; justify-content: center; padding: 2rem 1rem; }
+    .container { max-width: 640px; width: 100%; }
+    .hero { text-align: center; padding: 3rem 1rem 2rem; }
+    .avatar { width: 80px; height: 80px; border-radius: 50%; background: #e1f5ee; color: #0F6E56; font-size: 28px; font-weight: 500; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; }
+    .company { font-size: 16px; font-weight: 600; color: #185FA5; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.75rem; }
+    h1 { font-size: 28px; font-weight: 500; margin-bottom: 0.5rem; }
+    .subtitle { font-size: 16px; color: #555; margin-bottom: 0.5rem; }
+    .badge { display: inline-block; background: #eaf3de; color: #3b6d11; font-size: 12px; padding: 4px 12px; border-radius: 8px; margin-top: 0.5rem; }
+    .card { background: #fff; border: 0.5px solid #ddd; border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .card h2 { font-size: 16px; font-weight: 500; margin-bottom: 1rem; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .grid-item { background: #f5f5f3; border-radius: 8px; padding: 0.75rem 1rem; }
+    .grid-item p:first-child { font-size: 13px; font-weight: 500; margin-bottom: 3px; }
+    .grid-item p:last-child { font-size: 12px; color: #777; }
+    .cta-card { background: #fff; border: 0.5px solid #ddd; border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; text-align: center; }
+    .cta-card p { font-size: 15px; color: #555; margin-bottom: 1.25rem; }
+    .widget-wrapper { display: flex; justify-content: center; align-items: center; margin-top: 0.5rem; }
+    .footer { text-align: center; font-size: 12px; color: #888; padding: 1rem 0; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <div class="avatar">J</div>
+    <p class="company">HeatLab HVAC/R & Energy Consultation</p>
+    <h1>James — AI Consultant</h1>
+    <p class="subtitle">HVAC/R System Upgrades Specialist</p>
+    <span class="badge">Available now</span>
+  </div>
+  <div class="card">
+    <h2>What James can help with</h2>
+    <div class="grid">
+      <div class="grid-item"><p>System upgrades</p><p>Modernize your HVAC/R equipment</p></div>
+      <div class="grid-item"><p>Equipment selection</p><p>Choose the right system for your needs</p></div>
+      <div class="grid-item"><p>Energy efficiency</p><p>Reduce operating costs and consumption</p></div>
+      <div class="grid-item"><p>Refrigerant transitions</p><p>Navigate new refrigerant regulations</p></div>
+    </div>
+  </div>
+  <div class="cta-card">
+    <p>Unbiased consultation designed to give you clarity.</p>
+    <div class="widget-wrapper">
+      <vapi-widget
+        public-key="c6b7e57a-4990-41df-8035-953b65e3c93f"
+        assistant-id="63ff9905-03ea-4273-81d0-fa99be083505"
+        mode="voice"
+        theme="light"
+        size="compact"
+        accent-color="#185FA5"
+        button-base-color="#185FA5"
+        button-accent-color="#FFFFFF"
+        main-label="Talk with James"
+        start-button-text="Start Consultation"
+        end-button-text="End Call"
+        empty-voice-message="Click the button below to start your free consultation"
+      ></vapi-widget>
+    </div>
+  </div>
+  <div class="footer">Powered by Vapi AI &nbsp;·&nbsp; James AI Consulting</div>
+</div>
+<script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript"></script>
+</body>
+</html>
